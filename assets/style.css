@@ -531,3 +531,74 @@ body.menu-open .hdr.on-dark{
   background:var(--on-dark); color:var(--ink); text-decoration:none;
   display:grid; place-content:center; justify-items:center; gap:.9rem; text-align:center;
   font:600 .9rem/1.25 var(--sans); letter-spacing:.08em; t
+/* ===== MAC FOOTER FIX ===== */
+
+footer.ftr .ftr-top {
+    display: grid !important;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 22px;
+    align-items: stretch;
+    padding: 40px 0;
+}
+
+footer.ftr .ftr-card {
+    display: block;
+    padding: 25px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 14px;
+    background: rgba(255,255,255,0.05);
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+footer.ftr .ftr-card:hover {
+    background: rgba(255,255,255,0.09);
+    transform: translateY(-4px);
+}
+
+footer.ftr .ftr-card h2 {
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+footer.ftr .ftr-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer.ftr .ftr-card li {
+    margin-bottom: 15px;
+}
+
+footer.ftr .ftr-card a {
+    text-decoration: none;
+    color: inherit;
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+footer.ftr .ftr-card a:hover {
+    opacity: 1;
+}
+
+footer.ftr .ftr-brand {
+    padding: 20px;
+}
+
+footer.ftr .ftr-tag {
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+    footer.ftr .ftr-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    footer.ftr .ftr-top {
+        grid-template-columns: 1fr;
+    }
+}
